@@ -75,8 +75,14 @@ class Calculadora
      *
      * @throws \InvalidArgumentException  Si $b es igual a cero.
      */
-public function dividir($a, $b)
-{
-    return 0;
-}
+    public function dividir($a, $b)
+    {
+        if ($b == 0) {
+            throw new \InvalidArgumentException(
+                "⚠️  División por cero no permitida: el divisor debe ser distinto de 0."
+            );
+        }
+
+        return $a / $b;
+    }
 }
