@@ -80,7 +80,9 @@ class CalculadoraTest extends TestCase
     // ══════════════════════════════════════════════════════════
     //  🚨  TEST — DIVISIÓN POR CERO  (manejo de error crítico)
     // ══════════════════════════════════════════════════════════
-    /**
+    // HORA 3: Robustez del sistema - manejo de error critico
+ public function testDivisionPorCeroLanzaExcepcion(): 
+ void/**
      * Verifica que dividir por cero lanza InvalidArgumentException
      * en lugar de dejar que PHP reviente con un DivisionByZeroError.
      *
