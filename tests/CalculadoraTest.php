@@ -80,9 +80,7 @@ class CalculadoraTest extends TestCase
     // ══════════════════════════════════════════════════════════
     //  🚨  TEST — DIVISIÓN POR CERO  (manejo de error crítico)
     // ══════════════════════════════════════════════════════════
-    // HORA 3: Robustez del sistema - manejo de error critico
- public function testDivisionPorCeroLanzaExcepcion(): 
- void/**
+    /**
      * Verifica que dividir por cero lanza InvalidArgumentException
      * en lugar de dejar que PHP reviente con un DivisionByZeroError.
      *
@@ -90,7 +88,9 @@ class CalculadoraTest extends TestCase
      *  → Este test llegó primero sin el guard en dividir()          ❌ RED
      *  → Se añadió el if ($b == 0) throw …                         ✅ GREEN
      */
-    public function testDivisionPorCeroLanzaExcepcion(): void
+    // HORA 3: Robustez del sistema - manejo de error critico
+      public function testDivisionPorCeroLanzaExcepcion(): void
+
     {
         $this->expectException(\InvalidArgumentException::class);
         $this->calc->dividir(5, 0);
